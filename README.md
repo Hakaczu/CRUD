@@ -1,7 +1,5 @@
 # Pharmacy CRUD Project
 
-**Code by Hakaczu**
-
 > **📝 Historical Note:** This was my first CRUD (Create, Read, Update, Delete) project and is kept for historical and learning purposes. The code in this repository does not reflect my current skill level and coding practices. It serves as a milestone in my learning journey.
 
 ## About
